@@ -1,7 +1,7 @@
 # Dietary Vitamin K Intake and Insulin Resistance Markers in U.S. Adults: NHANES 2001–2018
 This repository contains the full R code used to reproduce the analyses presented in:
 
-add citation once published
+https://doi.org/10.3390/jcm15103763
 
 
 # Study Overview
