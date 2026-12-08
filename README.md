@@ -116,7 +116,7 @@ renv::restore()
 ```
 4. Run:
 ```text
-source("nhanes_analysis.R")
+source("vitK_nhanes_analysis.R")
 ```
 All output tables will be generated automatically in:
 ```text
